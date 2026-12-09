@@ -1,4 +1,14 @@
-# SANL — Scribus Auto Numbering Language
+<p align="center">
+  <img src="assets/sanl-logo.png" alt="SANL Logo" width="600">
+</p>
+
+<h1 align="center">SANL — Scribus Auto Numbering Language</h1>
+
+<p align="center">
+  Editorial numbering and reference engine for Scribus documents.
+</p>
+
+---
 
 SANL is a Python-based editorial numbering and reference engine for Scribus documents. It analyses semantic markers embedded in Scribus StoryText and publishes a new `.sla` document with numbered figures, tables, equations and boxes, resolved cross-references, and generated lists.
 
