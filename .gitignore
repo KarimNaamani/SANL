@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# PyInstaller build intermediates
+/build/
+/*.spec.bak
+
+# Inno Setup generated installer output
+/installer/windows/Output/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local legacy script
+AutoNumber.py
+
+# Generated test output
+tests/data/*_published.sla

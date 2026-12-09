@@ -1,0 +1,38 @@
+Livre de test SANL
+
+[[LIST_OF_FIGURES]]
+
+[[LIST_OF_TABLES]]
+
+[[LIST_OF_EQUATIONS]]
+
+Introduction.
+
+La [[REF label="fig_transformer"]] présente l'architecture générale.
+
+Le [[REF label="tab_models"]] compare plusieurs modèles.
+
+L'[[REF label="eq_attention"]] décrit l'attention.
+
+Référence inconnue : 
+[[REF label="unknown"]]
+
+[[FIGURE
+label="fig_transformer"
+caption="Architecture Transformer"
+]]
+
+[[TABLE
+label="tab_models"
+caption="Comparaison des modèles"
+]]
+
+[[EQUATION
+label="eq_attention"
+caption="Scaled Dot-Product Attention"
+]]
+
+[[FIGURE
+label="fig_unused"
+caption="Figure jamais référencée"
+]]
