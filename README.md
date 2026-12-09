@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sanl-logo.png" alt="SANL Logo" width="600">
+  <img src="./assets/sanl-logo.jpg" alt="SANL Logo" width="600">
 </p>
 
 <h1 align="center">SANL — Scribus Auto Numbering Language</h1>
